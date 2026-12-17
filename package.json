@@ -1,0 +1,20 @@
+{
+  "name": "2027techforum",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "2027 未來科技論壇 單頁式宣傳網站（Vite + Bootstrap）",
+  "engines": { "node": ">=20.19.0" },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@popperjs/core": "^2.11.8",
+    "bootstrap": "^5.3.3"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}
